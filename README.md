@@ -2,6 +2,7 @@
 
 **A visual networking lab for understanding clock offset, network delay, and synchronization error.**
 
+[![Validate lab CI](https://github.com/its-spark-dev/ntp-sync-lab/actions/workflows/validation.yml/badge.svg?branch=main&event=push)](https://github.com/its-spark-dev/ntp-sync-lab/actions/workflows/validation.yml)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](pyproject.toml)
 [![React + TypeScript](https://img.shields.io/badge/React-TypeScript-3178C6?logo=react&logoColor=white)](frontend/package.json)
 [![Offline examples](https://img.shields.io/badge/Demo-Offline%20ready-0f766e)](#explore-the-three-experiments)
