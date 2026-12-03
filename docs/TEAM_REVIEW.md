@@ -2,8 +2,10 @@
 
 **Phase 2 approved — 2026-11-23.** The project owner reports that teammates
 completed review and unanimously agreed to proceed. The P1.7 backend verdict
-remains PASS. P3.1 was implemented and reviewed; P3.2 shell/Real NTP Exchange is now authorized.
-The other two frontend experiments are outside the current task.
+remains PASS. All three web experiments and integrated acceptance were
+subsequently completed. This document retains the original backend review
+context; see [INTEGRATION_VALIDATION.md](INTEGRATION_VALIDATION.md) for the later
+validation record.
 The checklist below is retained as review context, not invented meeting minutes.
 See [API.md](API.md) for the current API and [BACKEND_VALIDATION.md](BACKEND_VALIDATION.md)
 for the historical P1.7 evidence.

@@ -2,8 +2,10 @@
 
 The existing React app now implements **Network Delay & Accuracy** and
 **Clock Synchronization** alongside Real NTP Exchange. P3.2 and its presentation
-design were approved before this task. This work stops at P3.3: **P3.4 integrated
-acceptance and its G3 gate have not started or been claimed**.
+design were approved before implementation. The P3.3 results below are a
+historical feature checkpoint; subsequent integrated acceptance passed and was
+approved. See [INTEGRATION_VALIDATION.md](INTEGRATION_VALIDATION.md) for current
+integration evidence.
 
 ## Start
 
@@ -160,5 +162,4 @@ Reviewed screenshots (SIMULATION, not public measurements):
 - [Synchronization desktop](evidence/p3.3-sync-desktop.png) · [Synchronization mobile](evidence/p3.3-sync-mobile.png)
 
 Remaining manual checks: native Safari, the physical projector, and classroom
-spoken timing. P3.4's full integrated acceptance remains a separate authorized
-phase. No public NTP request, OS clock change, commit, or push was performed.
+spoken timing. Subsequent P3.4 acceptance is recorded in the integration report. No public NTP request, OS clock change, commit, or push was performed.

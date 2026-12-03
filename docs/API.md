@@ -1,10 +1,10 @@
 # P3.1 — Local HTTP API
 
-Phase 2 review and unanimous backend approval were reported by the project
-owner on **2026-11-23**. P3.1 implemented the API only. Follow-up: the authorized P3.2 React shell and
-Real NTP Exchange are now documented in [FRONTEND.md](FRONTEND.md); other
-experiment interfaces remain pending. No commit or push is
-part of this task.
+The local FastAPI adapter exposes the same calculation services as the CLI.
+All three React experiments are implemented; see [FRONTEND.md](FRONTEND.md)
+and [SIMULATIONS.md](SIMULATIONS.md). Integrated acceptance is recorded in
+[INTEGRATION_VALIDATION.md](INTEGRATION_VALIDATION.md). The original P3.1 test
+counts below are retained as a historical API-layer checkpoint.
 
 ## Install and run
 
@@ -173,8 +173,9 @@ FastAPI 0.165.0, Starlette 1.10.0, Pydantic 2.14.4, AnyIO 4.16.0, Uvicorn 0.54.0
 HTTPX 0.28.1. HTTPX ASGI transport avoids the current Starlette TestClient HTTPX
 deprecation. Other compatible dependency/platform combinations are not certified.
 
-Concurrency cancellation is tested with an AnyIO cancellation scope; browser
-UI and navigation behavior will be checked during frontend integration.
+Concurrency cancellation was tested with an AnyIO cancellation scope; browser
+navigation, pending operations, and cross-tab state are covered in the
+[integration report](INTEGRATION_VALIDATION.md).
 No new public NTP probe or OS clock modification occurred. P3.1 was reviewed before P3.2 began; the historical validation counts here
 remain those of the API-only task. Current frontend evidence is in FRONTEND.md.
 

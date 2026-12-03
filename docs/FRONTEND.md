@@ -4,7 +4,8 @@ P3.2 implemented the shell and first tab, followed by the approved presentation
 design revision. P3.3 now adds the other two interfaces, using the same visual
 system and Python API. See [SIMULATIONS.md](SIMULATIONS.md) for their controls,
 expected results, and current validation. The P3.2 evidence below is retained as
-historical evidence; it does not authorize or claim P3.4 integrated acceptance.
+historical evidence. Subsequent P3.4 integrated acceptance is recorded in
+[INTEGRATION_VALIDATION.md](INTEGRATION_VALIDATION.md).
 
 ## Run locally
 
