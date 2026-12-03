@@ -28,3 +28,27 @@ equation derived in the [learning guide](../LEARNING_GUIDE.md).
 
 The SVG includes a descriptive title and text alternative. The same numbers are
 available as a table in the guide. All project visuals use the [MIT license](../../LICENSE).
+
+## Social preview
+
+`social-preview.svg` is the editable source for `social-preview.png`, an opaque
+1280 × 640 share card using the README's palette, type style, and modeled values.
+It is original explanatory artwork, not an application screenshot. The example
+is visibly labeled SIMULATION: 60/20 ms delays, 80 ms network RTT, true offset
++100 ms, estimate +120 ms, and estimation error +20 ms. No live accuracy is claimed.
+
+Regenerate the PNG after installing frontend development dependencies and Chromium:
+
+```sh
+node frontend/scripts/render-social-preview.mjs
+```
+
+Rendering stays offline. System fonts can change slightly between operating
+systems; the checked PNG is the upload artifact and should be reviewed visually.
+GitHub recommends [1280 × 640 PNG/JPG/GIF under 1 MB](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/customizing-your-repositorys-social-media-preview).
+Uploading this file is a separate repository setting: open
+[Settings → General](https://github.com/its-spark-dev/ntp-sync-lab/settings),
+then **Social preview → Edit → Upload an image…**, and choose `social-preview.png`.
+Adding the file to Git alone does not configure the share image. Verify the
+repository page's `og:image` after upload; individual sharing services can cache
+their previous preview.
