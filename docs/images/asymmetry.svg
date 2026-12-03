@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="576" viewBox="0 0 1280 576" role="img" aria-labelledby="title description">
+  <title id="title">Same round trip. Different answer.</title>
+  <desc id="description">Three ideal simulated paths have an 80 millisecond network round trip and a true server-minus-client offset of positive 100 milliseconds. Forward and reverse delays of 20 and 60 milliseconds yield an 80 millisecond estimate with negative 20 millisecond error. Equal 40 millisecond delays yield the correct 100 millisecond estimate. Delays of 60 and 20 milliseconds yield a 120 millisecond estimate with positive 20 millisecond error. Bar length represents one-way delay; this is a model, not a live measurement.</desc>
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .eyebrow { font-size: 14px; font-weight: 650; letter-spacing: 2px; fill: #526076; }
+      .heading { font-size: 44px; font-weight: 650; letter-spacing: -1.5px; fill: #172438; }
+      .subtitle { font-size: 19px; fill: #526076; }
+      .label { font-size: 15px; font-weight: 600; fill: #526076; }
+      .value { font-size: 44px; font-weight: 650; letter-spacing: -1px; fill: #172438; }
+      .number { font-size: 17px; font-weight: 600; fill: #172438; }
+      .caption { font-size: 19px; font-weight: 600; fill: #172438; }
+    </style>
+  </defs>
+  <rect width="1280" height="576" rx="24" fill="#f5f7fa"/>
+  <text x="64" y="48" class="eyebrow">THE EXPERIMENT · IDEAL SIMULATION</text>
+  <text x="64" y="102" class="heading">Same round trip. Different answer.</text>
+  <text x="64" y="134" class="subtitle">Hold RTT at 80 ms and true offset at +100 ms. Change only the path balance.</text>
+
+  <g transform="translate(64 166)">
+    <rect width="360" height="290" rx="18" fill="#ffffff" stroke="#dce2eb"/>
+    <text x="24" y="38" class="eyebrow">REVERSE-HEAVY</text>
+    <text x="24" y="80" class="label">Estimated offset</text>
+    <text x="24" y="132" class="value">+80 ms</text>
+    <text x="24" y="177" class="label">FWD</text>
+    <rect x="82" y="161" width="52" height="18" rx="5" fill="#3979c7"/>
+    <text x="148" y="177" class="number">20 ms</text>
+    <text x="24" y="213" class="label">REV</text>
+    <rect x="82" y="197" width="156" height="18" rx="5" fill="#8b9db3"/>
+    <text x="252" y="213" class="number">60 ms</text>
+    <path d="M24 238 H336" stroke="#e5e9f0"/>
+    <text x="24" y="268" class="label">Estimation error</text>
+    <text x="336" y="268" text-anchor="end" class="number">−20 ms</text>
+  </g>
+
+  <g transform="translate(460 166)">
+    <rect width="360" height="290" rx="18" fill="#ffffff" stroke="#7b9ec5" stroke-width="2"/>
+    <text x="24" y="38" class="eyebrow">SYMMETRIC</text>
+    <text x="24" y="80" class="label">Estimated offset</text>
+    <text x="24" y="132" class="value">+100 ms</text>
+    <text x="24" y="177" class="label">FWD</text>
+    <rect x="82" y="161" width="104" height="18" rx="5" fill="#3979c7"/>
+    <text x="200" y="177" class="number">40 ms</text>
+    <text x="24" y="213" class="label">REV</text>
+    <rect x="82" y="197" width="104" height="18" rx="5" fill="#8b9db3"/>
+    <text x="200" y="213" class="number">40 ms</text>
+    <path d="M24 238 H336" stroke="#e5e9f0"/>
+    <text x="24" y="268" class="label">Estimation error</text>
+    <text x="336" y="268" text-anchor="end" class="number">0 ms</text>
+  </g>
+
+  <g transform="translate(856 166)">
+    <rect width="360" height="290" rx="18" fill="#ffffff" stroke="#dce2eb"/>
+    <text x="24" y="38" class="eyebrow">FORWARD-HEAVY</text>
+    <text x="24" y="80" class="label">Estimated offset</text>
+    <text x="24" y="132" class="value">+120 ms</text>
+    <text x="24" y="177" class="label">FWD</text>
+    <rect x="82" y="161" width="156" height="18" rx="5" fill="#3979c7"/>
+    <text x="252" y="177" class="number">60 ms</text>
+    <text x="24" y="213" class="label">REV</text>
+    <rect x="82" y="197" width="52" height="18" rx="5" fill="#8b9db3"/>
+    <text x="148" y="213" class="number">20 ms</text>
+    <path d="M24 238 H336" stroke="#e5e9f0"/>
+    <text x="24" y="268" class="label">Estimation error</text>
+    <text x="336" y="268" text-anchor="end" class="number">+20 ms</text>
+  </g>
+
+  <text x="64" y="502" class="caption">Bias = (forward delay − reverse delay) / 2</text>
+  <text x="64" y="537" class="subtitle">A lower RTT alone cannot establish accuracy. Real one-way delays and true offset remain unknown.</text>
+</svg>

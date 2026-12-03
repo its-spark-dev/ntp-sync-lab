@@ -7,7 +7,7 @@
 [![Offline examples](https://img.shields.io/badge/Demo-Offline%20ready-0f766e)](#explore-the-three-experiments)
 [![MIT License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
-[Quick start](#quick-start) · [Experiments](#explore-the-three-experiments) · [Engineering](#how-its-built) · [Validation](#validation) · [CLI](#quick-review-commands)
+[Quick start](#quick-start) · [Experiments](#explore-the-three-experiments) · [Learning guide](docs/LEARNING_GUIDE.md) · [Engineering](#how-its-built) · [CLI](#quick-review-commands) · [Contribute](CONTRIBUTING.md)
 
 ![Real NTP Exchange interface showing a preserved public NTP capture, its four timestamps, estimated offset, and RTT. The result is labeled REPLAY, original LIVE.](docs/images/exchange.png)
 
@@ -46,6 +46,18 @@ images were captured; results were not retouched.
 **LIVE** is an actual UDP exchange. **SIMULATION** uses controlled model inputs.
 **REPLAY** preserves an original saved result and its date. Packet animation is
 illustrative; its speed and geometry do not claim known one-way transit times.
+
+## One Question to Investigate
+
+**Does the same round-trip delay mean the same clock accuracy?** Hold the true
+offset at +100 ms and RTT at 80 ms, then change the balance of the two paths:
+
+![Three ideal simulations with an 80 ms RTT: 20/60 ms paths estimate +80 ms, 40/40 ms paths estimate +100 ms, and 60/20 ms paths estimate +120 ms.](docs/images/asymmetry.svg)
+
+The timestamp formula cannot recover unknown one-way delays from RTT alone.
+The simulations expose that ambiguity with known truth; the archived live result
+keeps truth unknown. Follow the [learning guide](docs/LEARNING_GUIDE.md) to
+predict, measure, calculate, correct, and export an explanation—entirely offline.
 
 ## Quick Start
 
@@ -141,8 +153,10 @@ The recorded integrated acceptance run passed the following checks:
 | Chromium development + built release | **56 tests passed** | [Integration report](docs/INTEGRATION_VALIDATION.md) |
 | Production build, API type drift, formatting | **Passed** | [Commands and environment](docs/INTEGRATION_VALIDATION.md) |
 
-These are documented local validation results, not a hosted CI status. Tests use
-fake clocks/transports and loopback UDP responders. Browser coverage checks
+These are documented local validation results. The [GitHub Actions workflow](.github/workflows/validation.yml)
+runs the Python, React, contract, formatting, build, and browser checks on pushes
+and pull requests; a hosted result is available only after the workflow runs.
+Tests use fake clocks/transports and loopback UDP responders. Browser coverage checks
 three-tab workflows, failures, cooldown, reset isolation, keyboard/reduced-motion
 behavior, responsive layouts, and selected Axe accessibility states. Public NTP
 requests are prohibited during automated tests.
@@ -265,12 +279,15 @@ need manual verification. [Demo runbook](docs/DEMO_RUNBOOK.md) ·
 
 | Guide | Contents |
 | --- | --- |
+| [Learning guide](docs/LEARNING_GUIDE.md) | Predictions, worked timestamps, expected outcomes, and offline commands |
 | [Frontend](docs/FRONTEND.md) | Development/release setup, design, and generated API types |
 | [Simulations](docs/SIMULATIONS.md) | Delay comparisons, virtual correction, and expected values |
 | [HTTP API](docs/API.md) | Endpoints, validation, errors, and network boundaries |
 | [Integrated validation](docs/INTEGRATION_VALIDATION.md) | Results, environment, corrected defects, and remaining limits |
 | [Architecture](docs/ARCHITECTURE.md) | Layer boundaries, timestamp conventions, and design decisions |
 | [Implementation history](docs/IMPLEMENTATION_PLAN.md) | Development phases and review gates |
+
+[Browse all documentation](docs/README.md) · [Inspect evidence and provenance](docs/evidence/README.md) · [Contribute](CONTRIBUTING.md)
 
 ## License
 

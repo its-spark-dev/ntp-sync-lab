@@ -228,3 +228,9 @@ frontend/*.tsbuildinfo
 
 # Local JetBrains IDE settings
 .idea/
+
+# Local machine metadata, credentials, and exported experiment results
+.DS_Store
+.env.*
+!.env.example
+/artifacts/

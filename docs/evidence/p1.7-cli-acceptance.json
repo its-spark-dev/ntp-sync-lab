@@ -1,6 +1,6 @@
 {
   "interpreter": "3.11.14 (main, Oct  9 2025, 16:16:55) [Clang 17.0.0 (clang-1700.6.3.2)]",
-  "package_file": "/private/var/folders/nk/45sf91b12957l1qgrj816l600000gn/T/ntp-sync-lab-p17-ohof1g8i/clean-venv/lib/python3.11/site-packages/ntp_sync_lab/__init__.py",
+  "package_file": "<validation-dir>/clean-venv/lib/python3.11/site-packages/ntp_sync_lab/__init__.py",
   "installed_before_test_tools": [
     "ntp-sync-lab"
   ],
@@ -247,7 +247,7 @@
         "--format",
         "json",
         "--output",
-        "/var/folders/nk/45sf91b12957l1qgrj816l600000gn/T/ntp-sync-lab-p17-ohof1g8i/console-export.json"
+        "<validation-dir>/console-export.json"
       ],
       "expected_exit": 0,
       "actual_exit": 0,
@@ -262,7 +262,7 @@
         "--format",
         "json",
         "--output",
-        "/var/folders/nk/45sf91b12957l1qgrj816l600000gn/T/ntp-sync-lab-p17-ohof1g8i/console-export.json"
+        "<validation-dir>/console-export.json"
       ],
       "expected_exit": 4,
       "actual_exit": 4,
@@ -275,7 +275,7 @@
       "args": [
         "replay",
         "--file",
-        "/var/folders/nk/45sf91b12957l1qgrj816l600000gn/T/ntp-sync-lab-p17-ohof1g8i/console-export.json",
+        "<validation-dir>/console-export.json",
         "--format",
         "json"
       ],
@@ -292,7 +292,7 @@
         "--format",
         "json",
         "--output",
-        "/var/folders/nk/45sf91b12957l1qgrj816l600000gn/T/ntp-sync-lab-p17-ohof1g8i/console-export.json",
+        "<validation-dir>/console-export.json",
         "--overwrite"
       ],
       "expected_exit": 0,
@@ -306,7 +306,7 @@
       "args": [
         "replay",
         "--file",
-        "/var/folders/nk/45sf91b12957l1qgrj816l600000gn/T/ntp-sync-lab-p17-ohof1g8i/console-bad.json",
+        "<validation-dir>/console-bad.json",
         "--format",
         "json"
       ],
@@ -628,7 +628,7 @@
         "--format",
         "json",
         "--output",
-        "/var/folders/nk/45sf91b12957l1qgrj816l600000gn/T/ntp-sync-lab-p17-ohof1g8i/module-export.json"
+        "<validation-dir>/module-export.json"
       ],
       "expected_exit": 0,
       "actual_exit": 0,
@@ -643,7 +643,7 @@
         "--format",
         "json",
         "--output",
-        "/var/folders/nk/45sf91b12957l1qgrj816l600000gn/T/ntp-sync-lab-p17-ohof1g8i/module-export.json"
+        "<validation-dir>/module-export.json"
       ],
       "expected_exit": 4,
       "actual_exit": 4,
@@ -656,7 +656,7 @@
       "args": [
         "replay",
         "--file",
-        "/var/folders/nk/45sf91b12957l1qgrj816l600000gn/T/ntp-sync-lab-p17-ohof1g8i/module-export.json",
+        "<validation-dir>/module-export.json",
         "--format",
         "json"
       ],
@@ -673,7 +673,7 @@
         "--format",
         "json",
         "--output",
-        "/var/folders/nk/45sf91b12957l1qgrj816l600000gn/T/ntp-sync-lab-p17-ohof1g8i/module-export.json",
+        "<validation-dir>/module-export.json",
         "--overwrite"
       ],
       "expected_exit": 0,
@@ -687,7 +687,7 @@
       "args": [
         "replay",
         "--file",
-        "/var/folders/nk/45sf91b12957l1qgrj816l600000gn/T/ntp-sync-lab-p17-ohof1g8i/module-bad.json",
+        "<validation-dir>/module-bad.json",
         "--format",
         "json"
       ],
