@@ -76,7 +76,7 @@ test('one explicit request, configured ID and cooldown under double click', asyn
   await page.goto('/');
   const button = page.getByRole('button', { name: 'Measure once' });
   await button.click({ clickCount: 2 });
-  await expect(page.getByText('LIVE MEASUREMENT')).toBeVisible();
+  await expect(page.getByText('LIVE MEASUREMENT', { exact: true })).toBeVisible();
   await expect(page.getByRole('button', { name: /Available in/ })).toBeDisabled();
   expect(count).toBe(1);
 });

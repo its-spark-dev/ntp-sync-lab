@@ -54,7 +54,8 @@ test('in-flight live result and cooldown survive navigation and other-tab reset'
   await page.getByRole('tab', { name: /Real NTP/ }).click();
   await expect(page.getByRole('button', { name: 'Measuring…' })).toBeDisabled();
   release();
-  await expect(page.getByText('LIVE MEASUREMENT')).toBeVisible();
+  await expect(page.getByRole('button', { name: /^Live measurement/ })).toBeVisible();
+  await expect(page.getByText('LIVE MEASUREMENT', { exact: true })).toBeVisible();
   await expect(page.getByRole('button', { name: /Available in/ })).toBeDisabled();
   await page.getByRole('tab', { name: /Clock Synchronization/ }).click();
   await page.getByRole('tabpanel').getByRole('button', { name: 'Reset experiment' }).click();
