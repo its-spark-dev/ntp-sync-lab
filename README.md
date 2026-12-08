@@ -1,3 +1,5 @@
+![NTP Sync Lab — Measure time. Understand the error. Simulation showing how asymmetric network delays produce a +20 ms estimation error.](docs/images/social-preview.png)
+
 # NTP Sync Lab — Network Measurement & Clock Synchronization Laboratory
 
 A full-stack networking laboratory featuring real NTPv4 UDP exchanges,
