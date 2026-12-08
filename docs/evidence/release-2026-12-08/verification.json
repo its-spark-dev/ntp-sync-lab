@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-08",
+  "timezone": "America/New_York",
+  "base_commit": "c6e83113c2dc295255f86b2a6b94031bd8f3a30a",
+  "release_version": "1.0.0",
+  "platform": "macOS arm64",
+  "python": "3.11.14",
+  "node": "26.5.0",
+  "npm": "11.17.0",
+  "pytest": {
+    "tests": "649",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "5.788"
+  },
+  "vitest": {
+    "passed": 40,
+    "failed": 0,
+    "skipped": 0,
+    "files": 3
+  },
+  "playwright": {
+    "passed": 56,
+    "failed": 0,
+    "skipped": 0,
+    "development": 28,
+    "release": 28,
+    "duration_seconds": 33.1
+  },
+  "checks": {
+    "api_types": "pass",
+    "prettier": "pass",
+    "typescript_and_production_build": "pass",
+    "sdist_and_wheel": "pass",
+    "wheel_from_sdist": "pass",
+    "installed_wheel_offline_commands_passed": 7
+  },
+  "presentation": {
+    "pages": 4,
+    "size_bytes": 667353,
+    "sha256": "9bab4139a5a555ca42ca055ffbb04f822fe1fc9ed949f613bfef58775900a2a3",
+    "all_pages_visually_inspected": true
+  },
+  "history_scan": {
+    "reachable_commits_before_preparation": 21,
+    "distinct_text_blobs": 161,
+    "detect_secrets_version": "1.5.0",
+    "provider_verification_requests": false,
+    "detector_candidates": 1,
+    "confirmed_credentials": 0
+  },
+  "not_executed": [
+    "native Safari/WebKit",
+    "physical projector viewing",
+    "independently measured classroom timing",
+    "hosted CI for the final local commit"
+  ],
+  "normalization": "Only repository and temporary-machine path prefixes in validation.txt were replaced with <repository> and <audit-temp>; counts and outcomes are unchanged.",
+  "final_staged_scan": {
+    "detector_candidates": 4,
+    "confirmed_credentials": 0,
+    "classification": "Preserved public NTP response bytes (two copies), public base commit SHA, and presentation SHA-256."
+  }
+}

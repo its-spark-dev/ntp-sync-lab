@@ -1,6 +1,8 @@
-# NTP Sync Lab
+# NTP Sync Lab — Network Measurement & Clock Synchronization Laboratory
 
-**A visual networking lab for understanding clock offset, network delay, and synchronization error.**
+A full-stack networking laboratory featuring real NTPv4 UDP exchanges,
+precision-aware timestamp processing, deterministic network-delay simulations,
+and virtual clock synchronization.
 
 [![Validate lab CI](https://github.com/its-spark-dev/ntp-sync-lab/actions/workflows/validation.yml/badge.svg?branch=main&event=push)](https://github.com/its-spark-dev/ntp-sync-lab/actions/workflows/validation.yml)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](pyproject.toml)
@@ -20,6 +22,9 @@ that estimate. This project makes the relationship visible through three
 interactive experiments, a standalone CLI, and one shared Python calculation
 engine. The web interface is designed for a short classroom demonstration, with
 large values, inspectable calculations, and explicit data-source labels.
+
+Completed and presented for **CSE 3461** by **Jiho, Sumanth, Sang, and Sean**.
+[Final project presentation (PDF)](docs/presentation/NTP_Sync_Lab_Presentation.pdf).
 
 ## Explore the Three Experiments
 
@@ -145,14 +150,14 @@ polling service is required. [Architecture and contracts](docs/ARCHITECTURE.md).
 
 ## Validation
 
-The recorded integrated acceptance run passed the following checks:
+The final release verification on **2026-12-08** passed the following checks:
 
 | Area | Result | Evidence |
 | --- | --- | --- |
-| Python engine, protocol, CLI, API | **649 tests passed** | [Integration report](docs/INTEGRATION_VALIDATION.md) |
-| React unit/component behavior | **40 tests passed** | [Integration report](docs/INTEGRATION_VALIDATION.md) |
-| Chromium development + built release | **56 tests passed** | [Integration report](docs/INTEGRATION_VALIDATION.md) |
-| Production build, API type drift, formatting | **Passed** | [Commands and environment](docs/INTEGRATION_VALIDATION.md) |
+| Python engine, protocol, CLI, API | **649 tests passed** | [Release audit](docs/RELEASE_AUDIT.md#python-verification) |
+| React unit/component behavior | **40 tests passed** | [Release audit](docs/RELEASE_AUDIT.md#frontend-verification) |
+| Chromium development + built release | **56 tests passed** | [Release audit](docs/RELEASE_AUDIT.md#browser-verification) |
+| Production build, API type drift, formatting | **Passed** | [Commands and environment](docs/RELEASE_AUDIT.md) |
 
 These are documented local validation results. The [GitHub Actions workflow](.github/workflows/validation.yml)
 runs the Python, React, contract, formatting, build, and browser checks on pushes
@@ -272,14 +277,17 @@ and control blocks. Do not reset polling state to force a retry. A failed reques
 stays visible until the user explicitly chooses another action. See the
 [original interoperability evidence](docs/INTEROPERABILITY.md).
 
-Native Safari, physical projector readability, and spoken classroom timing still
-need manual verification. [Demo runbook](docs/DEMO_RUNBOOK.md) ·
+Native Safari and physical projector readability are not certified by the
+automated checks. Classroom completion is owner-reported; no measured rehearsal
+timing is claimed. [Demo runbook](docs/DEMO_RUNBOOK.md) ·
 [Presentation checklist](docs/PRESENTATION_CHECKLIST.md).
 
 ## Documentation
 
 | Guide | Contents |
 | --- | --- |
+| [Final project presentation (PDF)](docs/presentation/NTP_Sync_Lab_Presentation.pdf) | Original four-slide team presentation, archived from Google Slides |
+| [Release audit](docs/RELEASE_AUDIT.md) / [v1.0.0 release notes](docs/releases/v1.0.0.md) | Current verification, security review, version policy, and proposed release |
 | [Learning guide](docs/LEARNING_GUIDE.md) | Predictions, worked timestamps, expected outcomes, and offline commands |
 | [Frontend](docs/FRONTEND.md) | Development/release setup, design, and generated API types |
 | [Simulations](docs/SIMULATIONS.md) | Delay comparisons, virtual correction, and expected values |
@@ -289,6 +297,15 @@ need manual verification. [Demo runbook](docs/DEMO_RUNBOOK.md) ·
 | [Implementation history](docs/IMPLEMENTATION_PLAN.md) | Development phases and review gates |
 
 [Browse all documentation](docs/README.md) · [Inspect evidence and provenance](docs/evidence/README.md) · [Contribute](CONTRIBUTING.md)
+
+## Team and Attribution
+
+This is a four-person university project by **Jiho, Sumanth, Sang, and Sean**.
+The archived presentation records the team's presentation roles. Repository
+commit authorship alone does not establish individual implementation ownership;
+engineering credit is collective. Existing copyright and license notices are
+preserved. Presentation citations and AI-assisted diagram disclosures remain
+visible in the original slides.
 
 ## License
 

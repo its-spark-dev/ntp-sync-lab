@@ -36,7 +36,8 @@ npm run test:e2e
 The browser harness owns ports 8000, 5173, and 8001. Stop other local lab servers
 first. On Linux, Playwright may require `npx playwright install --with-deps chromium`.
 The [validation workflow](.github/workflows/validation.yml) runs these checks on
-GitHub Actions. Its first hosted result is available only after publication.
+GitHub Actions. See the [release audit](docs/RELEASE_AUDIT.md) for the latest
+local verification and the separate historical CI result.
 
 ## Preserve the experiment contract
 

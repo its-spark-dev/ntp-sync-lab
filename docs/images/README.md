@@ -46,9 +46,6 @@ node frontend/scripts/render-social-preview.mjs
 Rendering stays offline. System fonts can change slightly between operating
 systems; the checked PNG is the upload artifact and should be reviewed visually.
 GitHub recommends [1280 × 640 PNG/JPG/GIF under 1 MB](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/customizing-your-repositorys-social-media-preview).
-Uploading this file is a separate repository setting: open
-[Settings → General](https://github.com/its-spark-dev/ntp-sync-lab/settings),
-then **Social preview → Edit → Upload an image…**, and choose `social-preview.png`.
-Adding the file to Git alone does not configure the share image. Verify the
-repository page's `og:image` after upload; individual sharing services can cache
-their previous preview.
+The repository's custom GitHub Social Preview is already configured; the release
+audit verified `usesCustomOpenGraphImage: true` on 2026-12-08. The existing artwork
+and setting were preserved. Individual sharing services may cache their preview.
