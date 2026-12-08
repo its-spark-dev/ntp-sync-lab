@@ -5,6 +5,8 @@ from the interface to its assumptions, implementation, and supporting evidence.
 
 | Start here if you want to… | Read |
 | --- | --- |
+| Review the final classroom presentation | [Original four-slide PDF](presentation/NTP_Sync_Lab_Presentation.pdf) and [archive provenance](presentation/README.md) |
+| Assess the stable release candidate | [Release audit](RELEASE_AUDIT.md) and [v1.0.0 release notes](releases/v1.0.0.md) |
 | Run the app or CLI | [Quick start](../README.md#quick-start) |
 | Understand the experiment and explain its results | [Learning guide](LEARNING_GUIDE.md) |
 | Inspect equations, signs, and simulation assumptions | [Simulations](SIMULATIONS.md) |

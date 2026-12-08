@@ -146,7 +146,7 @@ vulnerabilities at installation; browser logs contained an environment-only
 NO_COLOR/FORCE_COLOR warning. These checks do not certify every browser or a
 physical projector.
 
-Runtime build: React 19.3.1, TypeScript 5.9.3, Vite 7.3.8; Vitest 4.1.12,
+Historical P3.2 runtime build: React 19.3.1, TypeScript 5.9.3, Vite 7.3.8; Vitest 4.1.12,
 Playwright 1.65.1 and axe-core integration 4.14.0. `package-lock.json` records the
 complete npm dependency resolution. The production JS bundle is approximately
 256 kB / 80 kB gzip, CSS 17 kB / 4 kB gzip, with no remote fonts/assets.
@@ -160,8 +160,10 @@ through development and release serving; and rejection of foreign origins.
 Axe checks cover mobile replay plus desktop empty and placeholder panels.
 
 At the P3.2 checkpoint, simulation interfaces were deferred; they are now
-implemented in P3.3. Full integrated acceptance remains pending P3.4. No commit, push, new public probe,
-or host clock modification is part of P3.2.
+implemented in P3.3. Integrated acceptance was subsequently completed in
+[P3.4](INTEGRATION_VALIDATION.md); current results are in the
+[release audit](RELEASE_AUDIT.md). No commit, push, new public probe, or host
+clock modification was part of P3.2.
 
 ## Reviewed screenshots
 

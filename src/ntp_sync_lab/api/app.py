@@ -117,7 +117,7 @@ def delay_document(body):
 def create_app(*, live_service=None, servers=None):
     service = live_service if live_service is not None else LiveService()
     configured = dict(servers if servers is not None else {'pool': 'pool.ntp.org'})
-    app = FastAPI(title='NTP Sync Lab API', version='0.1.0',
+    app = FastAPI(title='NTP Sync Lab API', version='1.0.0',
                   responses={status: {'model': ErrorResult} for status in (403, 404, 422, 429, 500, 502, 503, 504)})
     app.add_middleware(TrustedHostMiddleware, allowed_hosts=['localhost', '127.0.0.1'])
     slot = threading.Lock()

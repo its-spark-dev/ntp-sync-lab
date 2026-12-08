@@ -5,6 +5,7 @@ retained; historical evidence does not establish current server availability.
 
 | Artifact | What it supports |
 | --- | --- |
+| [Release verification summary](release-2026-12-08/verification.json), [test/build logs](release-2026-12-08/validation.txt), and [dependency audits](release-2026-12-08/dependency-audits.json) | Fresh 2026-12-08 v1.0.0 checks. Local path prefixes in logs are normalized; results are unchanged. Scope and exact commands are in the [release audit](../RELEASE_AUDIT.md). |
 | [p1.3-public-ntp.json](p1.3-public-ntp.json) | Original live interoperability attempts and saved exchange, including raw packets and unknown live ground truth. The packaged replay recording is byte-identical. |
 | [p1.7-cli-acceptance.json](p1.7-cli-acceptance.json) | Recorded clean-environment CLI acceptance checks, exit codes, and execution times. Machine-local temporary directory prefixes are replaced with `<validation-dir>` for publication; check outcomes are unchanged. |
 | [p1.7-cli-rehearsal.txt](p1.7-cli-rehearsal.txt) | Human-readable offline CLI rehearsal. |

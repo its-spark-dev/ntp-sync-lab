@@ -1,5 +1,11 @@
 # NTP Sync Lab — Architecture
 
+> Current status (2026-12-08): the owner reports the project completed and
+> presented. The original four slides are [archived as PDF](presentation/NTP_Sync_Lab_Presentation.pdf).
+> This document retains its phase-specific planning/rehearsal context below; old
+> approval boundaries and unchecked rehearsal boxes are historical, not current
+> release blockers. See the [release audit](RELEASE_AUDIT.md) for current evidence.
+
 Status: P3.4 is approved. Phase 4 documentation preparation is authorized and complete for this task: demo sequence, startup/preflight/reset, and offline alternatives. Slides, physical rehearsal, commits, and pushes are outside this task; G4 is not complete.
 
 ## 1. Purpose and repository findings

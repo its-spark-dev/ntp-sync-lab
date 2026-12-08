@@ -1,5 +1,11 @@
 # Presentation quick checklist
 
+> Current status (2026-12-08): the owner reports the project completed and
+> presented. The original four slides are [archived as PDF](presentation/NTP_Sync_Lab_Presentation.pdf).
+> This document retains its phase-specific planning/rehearsal context below; old
+> approval boundaries and unchecked rehearsal boxes are historical, not current
+> release blockers. See the [release audit](RELEASE_AUDIT.md) for current evidence.
+
 Use with [DEMO_RUNBOOK.md](DEMO_RUNBOOK.md). These boxes are **not yet verified
 by a human rehearsal**. Phase 4 work currently covers documentation only; slides,
 physical rehearsal, and new public probes are not performed by this change.
